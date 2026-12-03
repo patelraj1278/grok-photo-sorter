@@ -1,0 +1,4 @@
+Pillow
+requests
+xai-sdk
+python-dotenv
